@@ -1,7 +1,4 @@
-## Welcome to the angular-routing wiki!
-
-
-To Enable Hasing in your app
+## # To Enable Hasing in your app
 
 ADD Below line in **app.module.ts**
 
