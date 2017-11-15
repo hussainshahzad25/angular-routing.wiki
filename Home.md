@@ -3,7 +3,7 @@
 
 To Enable Hasing in your app
 
-ADD Below line in [app.module.ts]
+ADD Below line in **app.module.ts**
 
 1. import { HashLocationStrategy, LocationStrategy } from '@angular/common';
 
